@@ -43,7 +43,7 @@
     "test": "node ./out/test/runTest.js"
   },
   "devDependencies": {
-    "@types/glob": "~> 9.0.0",
+    "@types/glob": "~>9.0.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.6",
     "@types/vscode": "^1.146.0",
@@ -63,7 +63,7 @@
     "diff": "^8.0.2",
     "fast-uri": "^3.1.7",
     "js-yaml": "~> 4.3.1",
-    "glob": "^14.0.4",
+    "glob": "^14.0.7",
     "minimatch": ">=11.0.10",
     "picomatch": "~> 4.0.4",
     "config-helpers": "~> 0.6.0",
