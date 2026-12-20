@@ -46,4 +46,34 @@ const extensionConfig = {
     level: "log", // enables logging required for problem matchers
   },
 };
-module.exports = [ extensionConfig ];
+
+/** @type WebpackConfig */
+const webviewConfig = {
+  target: 'web',
+  mode: 'none',
+  entry: './src/viewer.ts',
+  output: {
+    path: path.resolve(__dirname, 'dist'),
+    filename: 'viewer.js'
+  },
+  resolve: {
+    extensions: ['.ts', '.js']
+  },
+  module: {
+    rules: [
+      {
+        test: /\.ts$/,
+        exclude: /node_modules/,
+        use: [{
+          loader: 'ts-loader',
+          options: {
+            configFile: 'tsconfig.webview.json'
+          }
+        }]
+      }
+    ]
+  },
+  devtool: 'nosources-source-map'
+};
+
+module.exports = [extensionConfig, webviewConfig];
