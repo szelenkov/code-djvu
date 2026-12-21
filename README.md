@@ -71,6 +71,27 @@ Useful commands:
 The extension entry point is `src/extension.ts`. Generated build output is written
 to `dist/` and `out/` and is not committed.
 
+### Build an installable VSIX
+
+Install dependencies, then run the VS Code Extension Manager packaging command
+from the repository root:
+
+```bash
+npm ci
+npx --yes @vscode/vsce package
+```
+
+`vsce package` runs the `vscode:prepublish` script, which builds the production
+bundles, then creates a versioned `.vsix` file in the repository root (currently
+`code-djvu-0.0.11.vsix`). To install it from a terminal, run:
+
+```bash
+code --install-extension code-djvu-0.0.11.vsix
+```
+
+Alternatively, in VS Code use **Extensions: Install from VSIX...** and select
+the generated file.
+
 ## Contributing
 
 Bug reports and pull requests are welcome. Keep changes focused, use the existing
@@ -79,7 +100,7 @@ behavior changes.
 
 ## Change log
 
-See [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](./CHANGELOG.md).
 
 ## License
 

@@ -54,7 +54,18 @@ npm run package
 ```
 
 Creates minified production bundles for the extension and webview, with hidden
-source maps. VSIX packaging is handled separately by the publishing workflow.
+source maps in `dist/`. This does not create an installable VSIX.
+
+### Package an installable VSIX
+
+```bash
+npx --yes @vscode/vsce package
+```
+
+Run from the repository root after `npm ci`. VSCE runs the
+`vscode:prepublish` script (`npm run package`) and creates a versioned `.vsix`
+file in the repository root. `.vscodeignore` keeps source and development files
+out of the package while retaining the generated `dist/` bundles and `media/`.
 
 ## Architecture
 
