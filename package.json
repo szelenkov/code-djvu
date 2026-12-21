@@ -2,7 +2,11 @@
   "name": "code-djvu",
   "displayName": "code-djvu",
   "description": "code djvu viewer",
-  "version": "0.0.10",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/szelenkov/code-djvu.git"
+  },
+  "version": "0.0.11",
   "engines": {
     "vscode": "^1.135.0"
   },
@@ -46,18 +50,17 @@
     "test": "node ./out/test/runTest.js"
   },
   "devDependencies": {
-    "@types/glob": "~>9.0.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.12",
-    "@types/vscode": "^1.150.0",
+    "@types/vscode": "^1.135.0",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.76.0",
-    "@vscode/test-electron": "^3.1.0",
+    "@vscode/test-electron": "^4.0.0",
     "eslint": "^10.17.0",
     "mocha": "^12.0.3",
-    "ts-loader": "^9.5.4",
-    "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "ts-loader": "^9.6.2",
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
   },
   "dependencies": {
     "code-djvu": "file:"
